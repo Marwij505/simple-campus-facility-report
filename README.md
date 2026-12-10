@@ -9,8 +9,8 @@ Aplikasi simulasi pelaporan kebersihan dan fasilitas kampus untuk praktikum Pemr
 | Nama | MARCELL JUNIAR WIJAYA |
 | Nomor Induk Mahasiswa (NIM) | 20240801050 |
 | Kategori NIM | Genap |
-| Kelas | KHI 002 — periksa kembali dengan kelas pada daftar hadir |
-| Paket | 5, Set B — pilihan paket dikonfirmasi mahasiswa |
+| Kelas | KH002 |
+| Paket | 5 - Set B |
 | Kampus | Universitas Esa Unggul Bekasi, Harapan Indah |
 | Nama repository pengumpulan | simple-campus-facility-report |
 
