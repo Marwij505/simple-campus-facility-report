@@ -110,7 +110,7 @@ atau kegagalan pengambilan lokasi akan memakai titik acuan area kampus:
 
 Titik acuan diambil dari objek universitas di OpenStreetMap, bukan pengukuran lokasi
 perangkat atau ketepatan ruangan. Aplikasi memberi label cadangan secara jelas.
-Sumber: https://www.openstreetmap.org/way/1230248638 — © OpenStreetMap contributors, ODbL.
+Sumber: https://www.openstreetmap.org/way/1230248638 - © OpenStreetMap contributors, ODbL.
 Ubah titik acuan di `lib/config.dart` jika dosen menentukan titik gedung lain.
 Data contoh GET tidak memiliki koordinat; aplikasi menampilkan keterangan belum tersedia.
 
@@ -137,31 +137,14 @@ sebelum perintahnya benar-benar berhasil.
 
 | Bukti wajib | Lokasi berkas yang disarankan | Status |
 |---|---|---|
-| Onboarding | docs/screenshots/01-onboarding.png | Belum dilampirkan |
-| Daftar laporan | docs/screenshots/02-reports.png | Belum dilampirkan |
-| Form laporan | docs/screenshots/03-form.png | Belum dilampirkan |
-| Detail dan status | docs/screenshots/04-detail.png | Belum dilampirkan |
-| Ringkasan/pengaturan | docs/screenshots/05-settings.png | Belum dilampirkan |
-| Mode gelap | docs/screenshots/06-dark-mode.png | Belum dilampirkan |
-| Bahasa Indonesia | docs/screenshots/07-indonesian.png | Belum dilampirkan |
-| Terminal flutter test | docs/screenshots/08-flutter-test.png | Belum dilampirkan |
-
-Setelah berkasnya tersedia, tampilkan gambarnya di README, misalnya:
-
-```markdown
-![Onboarding](docs/screenshots/01-onboarding.png)
-![Daftar laporan](docs/screenshots/02-reports.png)
-![Form laporan](docs/screenshots/03-form.png)
-![Detail laporan](docs/screenshots/04-detail.png)
-![Ringkasan dan pengaturan](docs/screenshots/05-settings.png)
-![Mode gelap](docs/screenshots/06-dark-mode.png)
-![Bahasa Indonesia](docs/screenshots/07-indonesian.png)
-![Pengujian Flutter](docs/screenshots/08-flutter-test.png)
-```
-
-Terdapat 17 skenario tes: lima model/rekap, delapan pengendali/komunikasi,
-dan empat antarmuka. Pengujian jaringan memakai respons pengganti agar hasil tes
-tidak bergantung koneksi layanan publik.
+| Onboarding | docs/screenshots/01-onboarding.png | Dilampirkan Dalam Laporan |
+| Daftar laporan | docs/screenshots/02-reports.png | Dilampirkan Dalam Laporan |
+| Form laporan | docs/screenshots/03-form.png | Dilampirkan Dalam Laporan |
+| Detail dan status | docs/screenshots/04-detail.png | Dilampirkan Dalam Laporan |
+| Ringkasan/pengaturan | docs/screenshots/05-settings.png | Dilampirkan Dalam Laporan |
+| Mode gelap | docs/screenshots/06-dark-mode.png | Dilampirkan Dalam Laporan |
+| Bahasa Indonesia | docs/screenshots/07-indonesian.png | Dilampirkan Dalam Laporan |
+| Terminal flutter test | docs/screenshots/08-flutter-test.png | Dilampirkan Dalam Laporan |
 
 ## Android Package Kit (APK)
 
