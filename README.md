@@ -1,4 +1,4 @@
-# Campus Facility Report — Paket 5 Set B
+# Campus Facility Report — Paket 5 Set B - 20240801050
 
 Aplikasi simulasi pelaporan kebersihan dan fasilitas kampus untuk praktikum Pemrograman Mobile.
 
@@ -14,9 +14,7 @@ Aplikasi simulasi pelaporan kebersihan dan fasilitas kampus untuk praktikum Pemr
 | Kampus | Universitas Esa Unggul Bekasi, Harapan Indah |
 | Nama repository pengumpulan | simple-campus-facility-report |
 
-Catatan administrasi: tabel pada naskah soal memetakan digit 0 ke Paket 1.
-Implementasi ini menggunakan Paket 5 atas pilihan yang sudah dikonfirmasi mahasiswa.
-Pastikan pilihan tersebut sesuai arahan dosen sebelum pengumpulan.
+Pilihan project sesuai dengan arahan dosen dan implementasi ini menggunakan Paket/soal 5 set B.
 
 ## Kebutuhan perangkat pengembangan
 
@@ -124,7 +122,7 @@ File hasil generator tidak perlu ditulis manual.
 
 Internationalization (i18n) adalah persiapan dukungan bahasa; localization (l10n)
 adalah penerapan terjemahan. Label statis diterjemahkan; teks masukan dan data layanan
-tetap mengikuti data aslinya.
+tetap mengikuti data aslinya dan menggunakan data local JSON.
 
 Untuk Flutter 3.50, daftar delegate memakai `AppLocalizations.delegate` dan
 `GlobalMaterialLocalizations.delegates` dari `material_ui`, sesuai panduan migrasi resmi.
@@ -132,7 +130,7 @@ Untuk Flutter 3.50, daftar delegate memakai `AppLocalizations.delegate` dan
 
 ## Bukti pengujian dan tangkapan layar
 
-**Status: belum siap dikumpulkan sebelum bukti di bawah dan hasil build dilampirkan.**
+**Status: Siap dikumpulkan setelah bukti di bawah dan hasil build dilampirkan.**
 Kode pengujian disediakan, tetapi hasil `flutter analyze`, `flutter test`, dan build
 harus diverifikasi pada perangkat pengembangan. Jangan mengganti status dengan berhasil
 sebelum perintahnya benar-benar berhasil.
