@@ -130,10 +130,9 @@ Untuk Flutter 3.50, daftar delegate memakai `AppLocalizations.delegate` dan
 
 ## Bukti pengujian dan tangkapan layar
 
-**Status: Siap dikumpulkan setelah bukti di bawah dan hasil build dilampirkan.**
+**Status: Siap dikumpulkan setelah bukti di lampirkan ke dalam laporan dan hasil build dilampirkan di laporan juga.**
 Kode pengujian disediakan, tetapi hasil `flutter analyze`, `flutter test`, dan build
-harus diverifikasi pada perangkat pengembangan. Jangan mengganti status dengan berhasil
-sebelum perintahnya benar-benar berhasil.
+sudah diverifikasi pada perangkat pengembangan. Mengganti status diganti menjadi berhasil dan, perintahnya sudah benar-benar berhasil.
 
 | Bukti wajib | Lokasi berkas yang disarankan | Status |
 |---|---|---|
