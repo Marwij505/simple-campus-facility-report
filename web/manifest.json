@@ -1,6 +1,6 @@
 {
-    "name": "i_dont_know_it_yet",
-    "short_name": "i_dont_know_it_yet",
+    "name": "simple-campus-facility-report",
+    "short_name": "simple-campus-facility-report",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

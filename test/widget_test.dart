@@ -2,11 +2,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:i_dont_know_it_yet/app.dart';
-import 'package:i_dont_know_it_yet/models/facility_report.dart';
-import 'package:i_dont_know_it_yet/report_controller.dart';
-import 'package:i_dont_know_it_yet/services/report_api.dart';
-import 'package:i_dont_know_it_yet/services/report_store.dart';
+import 'package:simple_campus_facility_report/app.dart';
+import 'package:simple_campus_facility_report/models/facility_report.dart';
+import 'package:simple_campus_facility_report/report_controller.dart';
+import 'package:simple_campus_facility_report/services/report_api.dart';
+import 'package:simple_campus_facility_report/services/report_store.dart';
 
 class WidgetStore implements ReportStore {
   @override

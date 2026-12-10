@@ -1,4 +1,4 @@
-# Campus Facility Report — Paket 5 Set B - 20240801050
+# Campus Facility Report - Paket 5 Set B - 20240801050
 
 Aplikasi simulasi pelaporan kebersihan dan fasilitas kampus untuk praktikum Pemrograman Mobile.
 
@@ -128,7 +128,7 @@ Untuk Flutter 3.50, daftar delegate memakai `AppLocalizations.delegate` dan
 `GlobalMaterialLocalizations.delegates` dari `material_ui`, sesuai panduan migrasi resmi.
 `l10n.yaml` memberi header pengabaian deprecation khusus kode hasil generator.
 
-## Bukti pengujian dan tangkapan layar
+## Bukti pengujian dan tangkapan layar di dalam laporan
 
 **Status: Siap dikumpulkan setelah bukti di lampirkan ke dalam laporan dan hasil build dilampirkan di laporan juga.**
 Kode pengujian disediakan, tetapi hasil `flutter analyze`, `flutter test`, dan build
@@ -144,6 +144,126 @@ sudah diverifikasi pada perangkat pengembangan. Mengganti status diganti menjadi
 | Mode gelap | docs/screenshots/06-dark-mode.png | Dilampirkan Dalam Laporan |
 | Bahasa Indonesia | docs/screenshots/07-indonesian.png | Dilampirkan Dalam Laporan |
 | Terminal flutter test | docs/screenshots/08-flutter-test.png | Dilampirkan Dalam Laporan |
+
+# Bukti pengujian dan tangkapan layar
+
+Pengujian manual dilakukan melalui Chrome pada Windows untuk memeriksa
+navigasi, validasi formulir, pembuatan laporan, pengambilan lokasi,
+perubahan status, penghapusan, bahasa, dan tema.
+
+Hasil pemeriksaan otomatis yang telah dijalankan:
+
+- `flutter analyze`: **No issues found**.
+- `flutter test`: **17 tes lulus — All tests passed**.
+
+Screenshot berikut ditampilkan utuh dari gambar asli yang digunakan
+dalam laporan. Klik gambar untuk melihatnya lebih jelas.
+Nama folder lama yang terlihat pada beberapa screenshot merupakan
+rekaman kondisi proyek saat pengujian dilakukan.
+
+### 1. Halaman pembuka
+
+Menampilkan identitas mahasiswa, paket soal, dan tombol masuk ke aplikasi.
+
+![Halaman pembuka aplikasi](docs/screenshots/01-onboarding.png)
+
+### 2. Daftar laporan awal
+
+Menampilkan data contoh yang diperoleh dari layanan API.
+
+![Daftar laporan awal](docs/screenshots/02-reports.png)
+
+![Kelanjutan daftar laporan awal](docs/screenshots/03-reports-continuation.png)
+
+### 3. Validasi formulir
+
+Kolom wajib yang belum diisi menampilkan pesan validasi.
+
+![Validasi kolom wajib pada formulir](docs/screenshots/04-form-validation.png)
+
+### 4. Permintaan izin lokasi
+
+Browser meminta izin ketika tombol pengambilan koordinat ditekan.
+
+![Permintaan izin akses lokasi](docs/screenshots/05-location-permission.png)
+
+### 5. Koordinat cadangan
+
+Saat izin lokasi ditolak, aplikasi menggunakan titik acuan kampus
+dan menampilkan keterangan bahwa koordinat tersebut adalah cadangan.
+
+![Penggunaan koordinat cadangan kampus](docs/screenshots/06-location-fallback.png)
+
+### 6. Koordinat perangkat
+
+Saat akses lokasi tersedia, koordinat perangkat berhasil ditampilkan.
+
+![Pengambilan koordinat perangkat](docs/screenshots/07-location-device.png)
+
+### 7. Pembuatan laporan
+
+Laporan baru tampil pada daftar dengan status Pending dan identitas NIM.
+
+![Laporan baru berhasil ditambahkan](docs/screenshots/08-report-created.png)
+
+### 8. Perubahan status menjadi Handling
+
+Status laporan dapat diubah menjadi Handling melalui halaman detail.
+
+![Status laporan Handling](docs/screenshots/09-status-handling.png)
+
+### 9. Perubahan status menjadi Done
+
+Status laporan dapat diubah menjadi Done dan muncul pemberitahuan penyimpanan.
+
+![Status laporan Done](docs/screenshots/10-status-done.png)
+
+### 10. Detail laporan dalam mode gelap
+
+Halaman detail menampilkan isi laporan, kategori, koordinat, dan pilihan status.
+
+![Detail laporan dalam mode gelap](docs/screenshots/11-report-detail-dark.png)
+
+### 11. Konfirmasi penghapusan
+
+Aplikasi menampilkan dialog konfirmasi sebelum laporan dihapus.
+
+![Dialog konfirmasi penghapusan](docs/screenshots/12-delete-confirmation.png)
+
+### 12. Hasil penghapusan
+
+Laporan yang dipilih dihapus dari daftar dan muncul pemberitahuan keberhasilan.
+
+![Laporan berhasil dihapus](docs/screenshots/13-report-deleted.png)
+
+### 13. Bahasa Indonesia
+
+Label antarmuka berubah mengikuti pilihan bahasa.
+Judul dan isi laporan tetap mengikuti teks yang dimasukkan pengguna.
+
+![Detail laporan berbahasa Indonesia](docs/screenshots/14-indonesian-detail.png)
+
+### 14. Ringkasan dan tema terang
+
+Halaman pengaturan menampilkan jumlah laporan berdasarkan status,
+pilihan bahasa, tema, dan profil pelapor.
+
+![Ringkasan dan pengaturan tema terang](docs/screenshots/15-settings-light.png)
+
+### 15. Ringkasan dan tema gelap
+
+Tema gelap dapat diterapkan melalui pengaturan aplikasi.
+
+![Ringkasan dan pengaturan tema gelap](docs/screenshots/16-settings-dark.png)
+
+### 16. Pengujian otomatis
+
+Bukti terminal menunjukkan analisis kode tanpa temuan dan 17 tes lulus.
+
+![Hasil flutter analyze dan flutter test](docs/screenshots/17-automated-tests.png)
+
+Bukti pembuatan paket Android (APK) dan pengujian penyimpanan setelah
+aplikasi ditutup lalu dibuka kembali belum dicantumkan dalam laporan ini.
 
 ## Android Package Kit (APK)
 

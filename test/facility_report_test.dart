@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:i_dont_know_it_yet/models/facility_report.dart';
+import 'package:simple_campus_facility_report/models/facility_report.dart';
 
 void main() {
   test('fromJson maps /comments and supplies default values', () {

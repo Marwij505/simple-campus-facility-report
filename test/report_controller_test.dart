@@ -4,12 +4,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
-import 'package:i_dont_know_it_yet/config.dart';
-import 'package:i_dont_know_it_yet/models/facility_report.dart';
-import 'package:i_dont_know_it_yet/report_controller.dart';
-import 'package:i_dont_know_it_yet/services/location_service.dart';
-import 'package:i_dont_know_it_yet/services/report_api.dart';
-import 'package:i_dont_know_it_yet/services/report_store.dart';
+import 'package:simple_campus_facility_report/config.dart';
+import 'package:simple_campus_facility_report/models/facility_report.dart';
+import 'package:simple_campus_facility_report/report_controller.dart';
+import 'package:simple_campus_facility_report/services/location_service.dart';
+import 'package:simple_campus_facility_report/services/report_api.dart';
+import 'package:simple_campus_facility_report/services/report_store.dart';
 
 /// Penyimpanan sementara untuk pengujian.
 /// Tes tidak membaca atau mengubah berkas laporan pengguna.

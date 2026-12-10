@@ -1,10 +1,10 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
-project(i_dont_know_it_yet LANGUAGES CXX)
+project(simple_campus_facility_report LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
-set(BINARY_NAME "i_dont_know_it_yet")
+set(BINARY_NAME "simple_campus_facility_report")
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.
